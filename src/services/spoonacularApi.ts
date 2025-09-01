@@ -1,6 +1,6 @@
 import { Recipe, SearchResponse } from '../types/Recipe';
 
-const API_KEY = '7fb11513a9574cb78426e8863d0145c7';
+const API_KEY = 'Key';
 const DEMO_RECIPES: Recipe[] = [
   {
     id: 1,
